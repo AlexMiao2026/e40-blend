@@ -2,7 +2,7 @@
 
 Works out how much E85 and pump gas to add, counting the fuel already in your tank, to hit E40 or any target ethanol blend.
 
-**Open it:** https://dosmiao.github.io/e40-blend/
+**Open it:** https://alexmiao2026.github.io/e40-blend/
 
 ## Put it on your iPhone
 
